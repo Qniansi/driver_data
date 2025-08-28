@@ -1,0 +1,26 @@
+<annotation>
+  <folder>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages</folder>
+  <filename>2440_1.jpg</filename>
+  <path>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages\2440_1.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>640</width>
+    <height>640</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>smoking</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>103</xmin>
+      <ymin>62</ymin>
+      <xmax>157</xmax>
+      <ymax>105</ymax>
+    </bndbox>
+  </object>
+</annotation>

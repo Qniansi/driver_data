@@ -1,0 +1,26 @@
+<annotation>
+  <folder>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages</folder>
+  <filename>315_1.jpg</filename>
+  <path>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages\315_1.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>493</width>
+    <height>493</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>drinking</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>201</xmin>
+      <ymin>80</ymin>
+      <xmax>290</xmax>
+      <ymax>252</ymax>
+    </bndbox>
+  </object>
+</annotation>

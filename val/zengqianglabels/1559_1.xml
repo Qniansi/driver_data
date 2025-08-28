@@ -1,0 +1,26 @@
+<annotation>
+  <folder>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages</folder>
+  <filename>1559_1.jpg</filename>
+  <path>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages\1559_1.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>543</width>
+    <height>543</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>phone</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>23</xmin>
+      <ymin>157</ymin>
+      <xmax>124</xmax>
+      <ymax>459</ymax>
+    </bndbox>
+  </object>
+</annotation>

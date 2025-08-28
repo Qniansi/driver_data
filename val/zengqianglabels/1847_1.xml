@@ -1,0 +1,26 @@
+<annotation>
+  <folder>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages</folder>
+  <filename>1847_1.jpg</filename>
+  <path>D:/BaiduNetdiskDownload/YOLO/val/zengqiangimages\1847_1.jpg</path>
+  <source>
+    <database>Unknown</database>
+  </source>
+  <size>
+    <width>464</width>
+    <height>464</height>
+    <depth>3</depth>
+  </size>
+  <segmented>0</segmented>
+  <object>
+    <name>drowsy</name>
+    <pose>Unspecified</pose>
+    <truncated>0</truncated>
+    <difficult>0</difficult>
+    <bndbox>
+      <xmin>229</xmin>
+      <ymin>265</ymin>
+      <xmax>327</xmax>
+      <ymax>355</ymax>
+    </bndbox>
+  </object>
+</annotation>
